@@ -7,13 +7,5 @@
         "consumer_secret": "xxxxxxxxxxxxxxxxxx",
         "access_token": "xxxxxxxxxxxxxxxxxx",
         "access_token_secret": "xxxxxxxxxxxxxxxxxx"
-    },
-    "math.AG": {
-        "username": "mathAGb",
-        "newsubmissions": "1",
-        "consumer_key": "xxxxxxxxxxxxxxxxxx",
-        "consumer_secret": "xxxxxxxxxxxxxxxxxx",
-        "access_token": "xxxxxxxxxxxxxxxxxx",
-        "access_token_secret": "xxxxxxxxxxxxxxxxxx"
     }
 }
